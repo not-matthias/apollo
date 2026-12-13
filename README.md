@@ -23,7 +23,7 @@ Modern and minimalistic blog theme powered by [Zola](https://getzola.org). See a
 - [x] Pagination
 - [x] Themes (light, dark, auto)
 - [x] Projects page
-- [x] Analytics using [GoatCounter](https://www.goatcounter.com/) / [Umami](https://umami.is/) / [Google Analytics](https://analytics.google.com/)
+- [x] Analytics using [GoatCounter](https://www.goatcounter.com/) / [Umami](https://umami.is/) / [Google Analytics](https://analytics.google.com/) / [A7s Analytics (A7s.ai)](https://a7s.ai/)
 - [x] Social Links
 - [x] MathJax Rendering
 - [x] Taxonomies

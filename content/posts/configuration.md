@@ -272,7 +272,7 @@ Enable or disable analytics tracking:
 enabled = false
 ```
 
-After enabling analytics, configure GoatCounter, Umami, or Google.
+After enabling analytics, configure GoatCounter, Umami, Google, or A7s Analytics (A7s.ai).
 
 ### GoatCounter
 
@@ -301,6 +301,19 @@ Configure Google Analytics:
 ```toml
 [extra.analytics.google]
 tracking_id = "G-XXXXXXXXXX"           # Your Google Analytics measurement ID
+```
+
+### A7s Analytics (A7s.ai)
+
+Configure [A7s Analytics (A7s.ai)](https://a7s.ai/):
+
+```toml
+[extra.analytics.a7s]
+site_key = "your_site_key" # Your A7s Analytics (A7s.ai) site key
+# script_url = "https://a7s.ai/js/a7s-privacy.js" # Optional: default https://a7s.ai/js/a7s-privacy.js
+# url_privacy = "standard" # Optional: "standard" (default) or "strict"
+# api_url = "/api/event" # Optional: custom first-party proxy endpoint
+# cookieless = false # Optional: disable browser localStorage visitor ID
 ```
 
 ## Fediverse Author Attribution

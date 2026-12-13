@@ -66,3 +66,10 @@ host_url = "https://stats.mywebsite.com" # default: https://api-gateway.umami.de
 
 [extra.analytics.google]
 tracking_id = "G-XXXXXXXXXX"  # Your Google Analytics tracking ID
+
+[extra.analytics.a7s]
+site_key = "your_site_key" # Your A7s Analytics (A7s.ai) site key
+# script_url = "https://a7s.ai/js/a7s-privacy.js" # Optional: default https://a7s.ai/js/a7s-privacy.js
+# url_privacy = "standard" # Optional: "standard" (default) or "strict"
+# api_url = "/api/event" # Optional: custom first-party proxy endpoint
+# cookieless = false # Optional: disable browser localStorage visitor ID
