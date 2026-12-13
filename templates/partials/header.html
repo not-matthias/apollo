@@ -125,6 +125,20 @@
                 gtag('config', '{{ tracking_id }}');
             </script>
         {% endif %}
+
+        {% if config.extra.analytics.a7s?.site_key %}
+            {% set site_key = config.extra.analytics.a7s.site_key %}
+            {% set script_url = config.extra.analytics.a7s?.script_url | default(value="https://a7s.ai/js/a7s-privacy.js") %}
+            {% set url_privacy = config.extra.analytics.a7s?.url_privacy | default(value="standard") %}
+
+            <script defer
+                    src="{{ script_url }}"
+                    data-site="{{ site_key }}"
+                    {% if url_privacy %}data-url-privacy="{{ url_privacy }}"{% endif %}
+                    {% if config.extra.analytics.a7s?.api_url %}data-api="{{ config.extra.analytics.a7s.api_url }}"{% endif %}
+                    {% if config.extra.analytics.a7s?.cookieless %}data-cookieless{% endif %}
+                    referrerpolicy="no-referrer"></script>
+        {% endif %}
     {% endif %}
 
     {# Fancy Codeblock #}
