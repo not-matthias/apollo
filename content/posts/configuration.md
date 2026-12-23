@@ -90,6 +90,8 @@ Defines the social media links.
   ]
   ```
 
+`icon` is the name of a file in `static/icons/social/` without the `.svg` extension. For a payment address, put a URI in `url`, for example `bitcoin:<address>` or `nano:<address>`.
+
 Social links will open in a new tab if `external_links_target_blank` is set to `true` in the `[markdown]` section of your config.
 
 ## Table of Contents (`toc`)
